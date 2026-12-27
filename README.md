@@ -6,6 +6,8 @@ I'm AjaxR. When I'm not a flying helicopter, I build **Windows desktop apps** co
 
 For fun, I make Discord bots and play around with Python, C, C#, Assembly, PHP, JavaScript, TypeScript and database engines.
 
+🪦 I also have **[a website](https://ajaxr0.github.io)**. It has a graveyard in it.
+
 🎃 I attended **Hacktoberfest 2026**.
 
 ### My projects
@@ -21,7 +23,7 @@ The code is private for now, and so are most of my other projects, so you'll hav
 - **Apple**: the ecosystem, the hardware, the history, and especially Apple silicon
 - **Linux**: tinkering with it and the kernel. If it boots, I'll probably try to change that. I mainly use CachyOS, and I stopped using Slopilot 11 three years ago
 - **Homelabbing**: see the setup below
-- **Games**: modded Minecraft, the Borderlands series, and big FNAF fan
+- **Games**: modded Minecraft, the Borderlands series, and big FNAF fan. When a modpack grabs me, I often end up hosting a server for it
 - **Music**: heavy metal, metal and hard rock
 
 ### My setup
